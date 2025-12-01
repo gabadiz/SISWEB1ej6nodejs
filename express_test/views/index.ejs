@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+
+  </head>
+  <body>
+    <button onclick="location.href='/login'">Log in</button>
+
+    <h1>Bienvenido a la tienda de guitarras</h1>
+    <p>Hoy veremos los mejores modelos de guitarras para tocar hard rock/metal</p>
+    <h2>Guitarras modelo sc/ les paul</h2>
+    <br>
+    <img src="/images/sc.png" alt="Logo" style="width:200px;height:auto;">
+    <br>
+    <p>Son guitarras muy clásicas, utilizadas en el hard rock, especialmente en los años 70, son muy pesadas, y tienen pastillas de doble bobina, también se pueden tocar suave y sirven para blues. La marca Gibson es la más reconocida en este modelo, aunque siempre puedes mirar epiphone</p>
+    <h2>Guitarras modelo flying V</h2>
+    <img src="/images/flyingV.png" alt="Logo" style="width:200px;height:auto;">
+    <p>Las guitarras Flying V son conocidas por su forma distintiva y su capacidad para producir un sonido potente. Son ideales para géneros como el metal y el hard rock. Si quieres una deberías mirar la marca jackson o ESP</p>
+    <br>
+    <h2>Guitarras modelo stratocaster</h2>
+    <img src="/images/stratocaster.png" alt="Logo" style="width:200px;height:auto;">
+    <p>Las guitarras Stratocaster son versátiles y se utilizan en una variedad de géneros musicales. Son conocidas por su comodidad y su sonido brillante. Yamaha y Fender son pioneras en este tipo de guitarras</p>
+    <ul id="messages"></ul>
+    <p>Chat guitarristico, no insultes ni faltes al respeto al resto de seres inferiores que no saben tocar "fa" :) </p>
+    <input id="m" autocomplete="off" placeholder="Riffea tu comentario" />
+    <button id="send">Riffear!!!</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/javascripts/chat.js"></script>
+      
+  
+  </body>
+</html>
